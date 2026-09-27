@@ -25,3 +25,7 @@ python main.py
 ```
 
 > Sur certains systèmes (Linux/Mac), il faudra peut-être utiliser `python3 main.py` à la place.
+
+## Auteur
+
+Keelan SOULARD
